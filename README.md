@@ -1,7 +1,12 @@
 ### Hi there 👋
 
-🚀 **B.Tech CSE Student | AI, Web Development & Agritech Builder**  
-First-year Computer Science student at ITM Skills University building interactive web applications, Python tools, and eco-tech concepts.
+I am a first-year B.Tech Computer Science & Engineering student at ITM Skills University in Navi Mumbai, focused on building practical software across web development, Python, and artificial intelligence.
+
+Through hands-on coursework and independent projects, I have built interactive web applications like NoteBoard and PosterAI using HTML, CSS, JavaScript, and generative AI APIs, alongside Python programs utilizing NumPy and object-oriented design. I am also passionate about exploring sustainable agritech and AI-driven product solutions.
+
+Currently sharpening my version-control workflow on GitHub ([github.com/Ashutosh45-maker](https://github.com/Ashutosh45-maker)) and preparing for the GitHub Foundations (GH-900) certification. Open to connecting with fellow developers, mentors, and peers to collaborate on software and AI builds!
+
+
 
 ### 💻 Languages & Tech Stack
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -20,3 +25,8 @@ First-year Computer Science student at ITM Skills University building interactiv
 - [ ] Earn the **GitHub Foundations (GH-900)** certification
 - [ ] Contribute to open-source web and AI repositories
 - [ ] Deploy full-stack AI and agritech prototypes
+
+Let's Connect:
+• Email: [Your Email Address]
+• LinkedIn: linkedin.com/in/ashutosh-paradkar
+• GitHub: github.com/Ashutosh45-maker
