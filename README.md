@@ -10,3 +10,12 @@ First-year Computer Science student at ITM Skills University exploring software 
 
 ### Let's Collaborate
 If you are interested in collaborating on web projects, AI tools, or open-source software, feel free to connect!
+### 📊 GitHub Streak & Stats
+![GitHub Streak](https://streak-stats.demolab.com/?user=Ashutosh45-maker&theme=dark&hide_border=true)
+
+### 🎯 Current Goals & Roadmap
+- [x] Build interactive web apps (*NoteBoard*, *PosterAI*, *Apex University*)
+- [x] Master Python fundamentals, NumPy & Object-Oriented Programming
+- [ ] Earn the **GitHub Foundations (GH-900)** certification
+- [ ] Contribute to open-source AI and web development repositories
+- [ ] Deploy full-stack AI and agritech prototypes
