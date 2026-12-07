@@ -29,7 +29,7 @@ Currently sharpening my version-control workflow on GitHub and preparing for the
 
 ---
 
-### 🤝 Let's Connect
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashutosh-paradkar)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashutosh45-maker)
+### 📊 GitHub Stats & Contribution Streak
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ashutosh45-maker&show_icons=true&theme=tokyonight&hide_border=true" alt="Ashutosh's GitHub Stats" height="165" />
+  <img src="
